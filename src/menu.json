@@ -1,0 +1,464 @@
+[
+  {
+    "id": "soups",
+    "title": "Soups",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Cream of Mushroom",
+        "notes": "",
+        "price": "₹275"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Cream of Chicken",
+        "notes": "",
+        "price": "₹275"
+      },
+      {
+        "diet": "veg",
+        "name": "Roasted Tomato Garlic",
+        "notes": "",
+        "price": "₹265"
+      },
+      {
+        "diet": "veg",
+        "name": "Thukpa",
+        "notes": "",
+        "price": "₹265"
+      },
+      {
+        "diet": "veg",
+        "name": "Lemon Coriander Clear",
+        "notes": "Veg / Chicken",
+        "price": "₹265 / 275"
+      },
+      {
+        "diet": "veg",
+        "name": "Manchow",
+        "notes": "Veg / Chicken",
+        "price": "₹265 / 275"
+      },
+      {
+        "diet": "veg",
+        "name": "Hot N Sour",
+        "notes": "Veg / Chicken",
+        "price": "₹265 / 275"
+      },
+      {
+        "diet": "veg",
+        "name": "Sweet Corn",
+        "notes": "Veg / Chicken",
+        "price": "₹265 / 275"
+      }
+    ]
+  },
+  {
+    "id": "healthy",
+    "title": "Full Masti",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Quinoa Salad",
+        "notes": "Quinoa, Cucumber, Broccoli, Tomato, Olive & Apple Cider Dressing",
+        "price": "₹365"
+      },
+      {
+        "diet": "veg",
+        "name": "Som Tom",
+        "notes": "",
+        "price": "₹345"
+      },
+      {
+        "diet": "veg",
+        "name": "Sauté Veggies",
+        "notes": "",
+        "price": "₹345"
+      },
+      {
+        "diet": "veg",
+        "name": "Mediterranean Greek Salad",
+        "notes": "Veg / Chicken",
+        "price": "₹365 / 385"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken Tikka Salad",
+        "notes": "",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Classic Caesar Salad",
+        "notes": "Veg / Chicken",
+        "price": "₹365 / 385"
+      },
+      {
+        "diet": "veg",
+        "name": "Green Indian Salad",
+        "notes": "",
+        "price": "₹265"
+      }
+    ]
+  },
+  {
+    "id": "dimsums",
+    "title": "Dimsums",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "New York Cheese Dimsum",
+        "notes": "",
+        "price": "₹365"
+      },
+      {
+        "diet": "veg",
+        "name": "Exotic Veg Dimsum",
+        "notes": "",
+        "price": "₹365"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken Gyoza",
+        "notes": "",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Steamed Momos",
+        "notes": "Veg / Chicken",
+        "price": "₹325 / 345"
+      },
+      {
+        "diet": "veg",
+        "name": "Tandoori Momos",
+        "notes": "Veg / Chicken",
+        "price": "₹325 / 345"
+      }
+    ]
+  },
+  {
+    "id": "pub-meals",
+    "title": "Pub Meals",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Artichoke N Mushroom Dip",
+        "notes": "Cheesy N Creamy Dip Served With Crispy Tortilla",
+        "price": "₹445"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken N Spinach Dip",
+        "notes": "Minced Chicken & Spinach In Cheese N Cream With Crispy Tortilla",
+        "price": "₹465"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Parmesan Chicken Melt",
+        "notes": "Parmesan Cheese & Seasoned Minced Chicken On Home-made Bread",
+        "price": "₹465"
+      },
+      {
+        "diet": "veg",
+        "name": "Crispy Toast N Hummus",
+        "notes": "",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Cheesy Garlic Toast",
+        "notes": "Plain / Seasoned · Garlic Bread Topped With Mozzarella Cheese Toasted",
+        "price": "₹385"
+      },
+      {
+        "diet": "egg",
+        "name": "Masala Scrambled Eggs",
+        "notes": "Indian Style Egg Bhurji With Toasted Garlic Bread",
+        "price": "₹365"
+      },
+      {
+        "diet": "veg",
+        "name": "Onion Rings",
+        "notes": "",
+        "price": "₹325"
+      },
+      {
+        "diet": "veg",
+        "name": "French Fries",
+        "notes": "Plain / Peri Peri",
+        "price": "₹295"
+      },
+      {
+        "diet": "veg",
+        "name": "Potato Wedges",
+        "notes": "Plain / Peri Peri",
+        "price": "₹295"
+      },
+      {
+        "diet": "veg",
+        "name": "Stuffed Cheese Bun",
+        "notes": "Home-made Bun Stuffed With Veggies & Four Types Of Cheese",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Lebanese Pita Slider",
+        "notes": "Veg / Chicken · Pita Bread With Hummus, Lettuce, Crushed Falafel / Chicken",
+        "price": "₹425 / 465"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Keema Pav",
+        "notes": "Soya / Chicken / Mutton",
+        "price": "₹425 / 525 / 585"
+      },
+      {
+        "diet": "veg",
+        "name": "Roasted Veggies Sandwich",
+        "notes": "Bell Peppers, Mushrooms, Broccoli, Feta With Chipotle Dressing",
+        "price": "₹425"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Crunchy Chicken Sandwich",
+        "notes": "Crispy Chicken, Tomato, Onion, Lettuce N Jalapeno",
+        "price": "₹445"
+      },
+      {
+        "diet": "veg",
+        "name": "Tandoori Cottage Cheese Sandwich",
+        "notes": "Cottage Cheese, Bell Peppers & Onion In Tandoori N Mint Mayo",
+        "price": "₹425"
+      },
+      {
+        "diet": "veg",
+        "name": "Mexican Patty Burger",
+        "notes": "Served With Fries",
+        "price": "₹425"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken Supreme Burger",
+        "notes": "Served With Fries",
+        "price": "₹465"
+      },
+      {
+        "diet": "veg",
+        "name": "Masala Soya Chaap",
+        "notes": "Soya Chaap In Chopped Onion N Tomato Masala With Malabar Parota",
+        "price": "₹425"
+      }
+    ]
+  },
+  {
+    "id": "pizzas",
+    "title": "Thin Crust Pizzas",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Margherita",
+        "notes": "Tomato Based Sauce, Mozzarella & Basil",
+        "price": "₹425"
+      },
+      {
+        "diet": "veg",
+        "name": "Artichoke N Mushroom",
+        "notes": "Shitake Mushroom, Artichoke & Sundried Tomato",
+        "price": "₹525"
+      },
+      {
+        "diet": "veg",
+        "name": "Mexicana",
+        "notes": "Corn, Onion, Capsicum, Jalapeno & Blended Cheese",
+        "price": "₹495"
+      },
+      {
+        "diet": "veg",
+        "name": "Backyard",
+        "notes": "Broccoli, Zucchini, Baby Corn, Beans, Mushrooms & Black Olives",
+        "price": "₹495"
+      },
+      {
+        "diet": "veg",
+        "name": "Peri Peri",
+        "notes": "Veg / Chicken · Cottage Cheese / Chicken Marinated In Peri Peri Sauce",
+        "price": "₹525 / 565"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Smoked Chicken Pizza",
+        "notes": "",
+        "price": "₹585"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Roasted Chicken Pizza",
+        "notes": "",
+        "price": "₹565"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken Tikka Pizza",
+        "notes": "",
+        "price": "₹565"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Pepperoni",
+        "notes": "",
+        "price": "₹585"
+      },
+      {
+        "diet": "veg",
+        "name": "Cheese Burst Add On",
+        "notes": "",
+        "price": "₹125"
+      }
+    ]
+  },
+  {
+    "id": "pasta",
+    "title": "Pasta",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Arrabiata",
+        "notes": "Veg / Chicken · Penne / Spaghetti",
+        "price": "₹465 / 485"
+      },
+      {
+        "diet": "veg",
+        "name": "Alfredo",
+        "notes": "Veg / Chicken · Penne / Spaghetti",
+        "price": "₹465 / 485"
+      },
+      {
+        "diet": "veg",
+        "name": "Signature Sauce",
+        "notes": "Veg / Chicken · Penne / Spaghetti",
+        "price": "₹465 / 485"
+      },
+      {
+        "diet": "veg",
+        "name": "Spaghetti Aglio E Olio",
+        "notes": "Veg / Chicken",
+        "price": "₹465 / 485"
+      },
+      {
+        "diet": "veg",
+        "name": "Penne Al Fungi",
+        "notes": "",
+        "price": "₹485"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Penne Smoked Chicken",
+        "notes": "",
+        "price": "₹545"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Butter Chicken Pasta",
+        "notes": "",
+        "price": "₹525"
+      },
+      {
+        "diet": "veg",
+        "name": "Spinach N Ricotta Cheese Ravioli",
+        "notes": "Creamy Parmesan, Herb Butter or Signature Pink Sauce",
+        "price": "₹465"
+      },
+      {
+        "diet": "nonveg",
+        "name": "Chicken Ravioli",
+        "notes": "Creamy Parmesan, Herb Butter or Signature Pink Sauce",
+        "price": "₹485"
+      },
+      {
+        "diet": "veg",
+        "name": "Lasagne",
+        "notes": "Veg / Chicken",
+        "price": "₹545 / 565"
+      }
+    ]
+  },
+  {
+    "id": "indian",
+    "title": "Indian Appetizers",
+    "items": [
+      {
+        "diet": "veg",
+        "name": "Crispy Rumali Roti",
+        "notes": "Folks' Speciality To Savour With Craft Beer",
+        "price": "₹325"
+      },
+      {
+        "diet": "veg",
+        "name": "Matar Kebab",
+        "notes": "Green Peas In Indian Spices Stuffed With Cheese, Shallow Fried",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Hariyali Kebab",
+        "notes": "Seasonal Green Vegetables Minced With Indian Spices, Deep Fried",
+        "price": "₹385"
+      },
+      {
+        "diet": "veg",
+        "name": "Gullar Kebab",
+        "notes": "Mix Vegetables Stuffed With Mozzarella, Corn Flakes Crumbed Fried",
+        "price": "₹395"
+      },
+      {
+        "diet": "veg",
+        "name": "Dahi K Sholey",
+        "notes": "Seasoned Hung Curd Stuffed In Bread, Deep Fried",
+        "price": "₹395"
+      },
+      {
+        "diet": "veg",
+        "name": "Dahi Kebab",
+        "notes": "",
+        "price": "₹395"
+      },
+      {
+        "diet": "veg",
+        "name": "Purani Dilli Ki Chaat",
+        "notes": "",
+        "price": "₹355"
+      },
+      {
+        "diet": "veg",
+        "name": "Palak Patta Chaat",
+        "notes": "",
+        "price": "₹355"
+      },
+      {
+        "diet": "veg",
+        "name": "Tandoori Broccoli",
+        "notes": "Cheesy / Spicy · Broccoli With Cheese N Cream Cooked In Clay Oven",
+        "price": "₹425"
+      },
+      {
+        "diet": "veg",
+        "name": "Rumali Paneer Tikka",
+        "notes": "Veggies, Cheese & Spices In Cottage Cheese Sheet, Clay Oven",
+        "price": "₹485"
+      },
+      {
+        "diet": "veg",
+        "name": "Shashlik Paneer Tikka",
+        "notes": "",
+        "price": "₹485"
+      },
+      {
+        "diet": "veg",
+        "name": "Classic Paneer Tikka",
+        "notes": "",
+        "price": "₹465"
+      }
+    ]
+  }
+]
